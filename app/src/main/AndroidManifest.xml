@@ -15,7 +15,7 @@
         android:banner="@mipmap/ic_launcher"
         android:hardwareAccelerated="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="jtgflix"
+        android:label="movierulz"
         android:supportsRtl="true"
         android:theme="@style/Theme.AppCompat.NoActionBar"
         android:usesCleartextTraffic="true">
