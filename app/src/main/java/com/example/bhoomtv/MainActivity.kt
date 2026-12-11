@@ -71,7 +71,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         setupVirtualCursor()
-        webView.loadUrl("https://jtgflix.xyz/") // 
+        webView.loadUrl("https://www.5movierulz.training/") // 
     }
 
     private fun setupVirtualCursor() {
